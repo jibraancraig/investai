@@ -1,0 +1,38 @@
+{
+  "name": "investment-ai-website",
+  "version": "1.0.0",
+  "description": "AI-powered investment analysis website with mathematical calculus and market trend analysis",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "live-server public --port=3000",
+    "build": "echo 'No build step needed for vanilla HTML/CSS/JS'",
+    "install-all": "npm install && cd server && npm install",
+    "start": "node server/index.js"
+  },
+  "keywords": [
+    "investment",
+    "ai",
+    "stock-analysis",
+    "finance",
+    "machine-learning"
+  ],
+  "author": "Investment AI Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2",
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0",
+    "node-cache": "^5.1.2",
+    "helmet": "^7.1.0",
+    "compression": "^1.7.4",
+    "morgan": "^1.10.0"
+  }
+}

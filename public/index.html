@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Investment AI - Professional Analysis Terminal</title>
+    <meta
+      name="description"
+      content="Professional investment analysis terminal with AI-powered insights"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=SF+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">Investment AI</div>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="main-container">
+      <!-- Left Panel - Search and Chart -->
+      <div class="left-panel">
+        <div class="search-section">
+          <div class="search-container">
+            <input
+              type="text"
+              id="tickerInput"
+              class="search-input"
+              placeholder="Search a stock symbol (AAPL, TSLA, GOOGL etc)"
+              maxlength="10"
+            />
+            <button id="analyzeBtn" class="analyse-btn">Analyse</button>
+          </div>
+        </div>
+
+        <!-- Chart Container -->
+        <div class="chart-container">
+          <div class="chart-title">Price Chart & Technical Indicators</div>
+          <canvas id="priceChart"></canvas>
+        </div>
+
+        <!-- Loading State -->
+        <div id="loadingState" class="loading-state hidden">
+          <div class="spinner"></div>
+          <p>Analyzing stock data...</p>
+        </div>
+      </div>
+
+      <!-- Right Panel - Info Boxes -->
+      <div class="right-panel">
+        <!-- Company Info Box -->
+        <div class="info-box">
+          <div class="info-box-title">Company Information</div>
+          <div id="companyInfo" class="company-info">
+            <!-- Company data will be populated here -->
+          </div>
+        </div>
+
+        <!-- AI Recommendation Box -->
+        <div class="info-box">
+          <div class="info-box-title">AI Recommendation</div>
+          <div id="aiRecommendation" class="recommendation-box">
+            <!-- AI recommendation will be populated here -->
+          </div>
+        </div>
+
+        <!-- Technical Analysis Box -->
+        <div class="info-box">
+          <div class="info-box-title">Technical Analysis</div>
+          <div id="technicalAnalysis" class="technical-analysis">
+            <!-- Technical indicators will be populated here -->
+          </div>
+        </div>
+
+        <!-- Risk Assessment Box -->
+        <div class="info-box">
+          <div class="info-box-title">Risk Assessment</div>
+          <div id="riskAssessment" class="risk-assessment">
+            <!-- Risk data will be populated here -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/analysis.js"></script>
+    <script src="js/charts.js"></script>
+  </body>
+</html>
